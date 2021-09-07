@@ -2,7 +2,7 @@
 <h1><code>🤖➕</code><br><br>Creating a Bot</h1>
 </div>
 
-This page will explain the basics of building a bot with Dexare.
+This page will explain the basics of building a bot with Voltare.
 
 ### `🤖📄` Defining a Config
 To start, you will need a configuration object. VOltare clients use a constructing object argument as it's config.  
